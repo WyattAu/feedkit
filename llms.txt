@@ -1,0 +1,14 @@
+# feedkit
+
+> Normalized open-source feed adapters for the argus intelligence platform. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+
+## Crates
+
+- [feedkit](https://docs.rs/feedkit): v0.1.0, Normalized open-source feed adapters for the argus intelligence platform
+
+## Docs
+
+- [feedkit site](https://feedkit.wyattau.com/)
+- [Source](https://github.com/WyattAu/feedkit)
+- [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
+- [Estate tools](https://tools.wyattau.com/)
